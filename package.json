@@ -1,5 +1,5 @@
 {
-  "name": "schema-truth",
+  "name": "@hamzaahmadaslam/schema-truth",
   "version": "1.0.0",
   "description": "Checks whether the values in a page's JSON-LD (prices, ratings, reviews, authors, dates, FAQ answers, addresses) are shown in the text visitors see, using TypeSafe's Jev model.",
   "type": "module",
@@ -31,8 +31,11 @@
     "type": "git",
     "url": "git+https://github.com/hamzaahmadaslam/schema-truth.git"
   },
-  "homepage": "https://github.com/hamzaahmadaslam/schema-truth#readme",
+  "homepage": "https://hamzaahmadaslam.com/open-source/schema-truth",
   "bugs": {
     "url": "https://github.com/hamzaahmadaslam/schema-truth/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

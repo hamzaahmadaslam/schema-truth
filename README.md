@@ -78,7 +78,7 @@ comes from your pages or from fixed text in the code.
 Needs Node.js 20 or later. It has no dependencies.
 
 ```sh
-npm install -g github:hamzaahmadaslam/schema-truth
+npm install -g @hamzaahmadaslam/schema-truth
 ```
 
 ## Usage
